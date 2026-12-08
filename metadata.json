@@ -1,0 +1,6 @@
+{
+  "name": "CELPIP Writing Practice Assistant",
+  "description": "Practice CELPIP-General Writing Task 1 emails and Task 2 survey responses with live word counts, countdown timers, structured feedback cards, draft comparison, and model answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
